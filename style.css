@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Helvetica, sans-serif;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 10px 20px;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 50px;
+}
+
+.section {
+  padding: 100px 50px;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: scroll;
+}
+
+.card {
+  min-width: 200px;
+  height: 200px;
+  background: #ddd;
+  margin-right: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.img-box {
+  height: 200px;
+  background: #ccc;
+}
